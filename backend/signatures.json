@@ -1,0 +1,17 @@
+[
+  {
+    "type": "sql_injection",
+    "pattern": "OR 1=1",
+    "severity": "high"
+  },
+  {
+    "type": "xss",
+    "pattern": "<script>",
+    "severity": "high"
+  },
+  {
+    "type": "directory_traversal",
+    "pattern": "../",
+    "severity": "medium"
+  }
+]
